@@ -1,0 +1,8 @@
+:root { color-scheme: dark; }
+body { margin: 0; background: #0d121c; color: #d9dee8; font: 17px/1.55 -apple-system, "Avenir Next", Helvetica, sans-serif; }
+main { max-width: 680px; margin: 0 auto; padding: 48px 22px 80px; }
+h1 { color: #fff; font-size: 34px; margin: 0 0 4px; }
+h2 { color: #f2a83b; font-size: 15px; letter-spacing: .12em; text-transform: uppercase; margin: 36px 0 8px; }
+a { color: #f2a83b; }
+.kicker { color: #8d96a8; margin: 0 0 28px; }
+footer { margin-top: 48px; color: #8d96a8; font-size: 14px; }
